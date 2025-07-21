@@ -1,0 +1,42 @@
+[
+  {
+    "id": "1",
+    "name": "Introduction to React Hooks",
+    "description": "A comprehensive guide to understanding and implementing React Hooks for modern web development. Learn useState, useEffect, useContext and more with practical examples.",
+    "contentImageLink": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?w=800&h=600&fit=crop&crop=center",
+    "contentLink": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+    "tags": ["React", "JavaScript", "Frontend", "Hooks", "Web Development"]
+  },
+  {
+    "id": "2", 
+    "name": "Modern CSS Grid Layouts",
+    "description": "Master the power of CSS Grid to create responsive, flexible layouts. From basic concepts to advanced techniques including grid areas, template areas, and responsive design patterns.",
+    "contentImageLink": "https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?w=800&h=600&fit=crop&crop=center",
+    "contentLink": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+    "tags": ["CSS", "Grid", "Layout", "Responsive Design", "Frontend"]
+  },
+  {
+    "id": "3",
+    "name": "TypeScript Best Practices",
+    "description": "Elevate your TypeScript skills with industry best practices. Learn about advanced types, generics, utility types, and how to write maintainable, type-safe code.",
+    "contentImageLink": "https://images.unsplash.com/photo-1516321318423-f06f85e504b3?w=800&h=600&fit=crop&crop=center",
+    "contentLink": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+    "tags": ["TypeScript", "JavaScript", "Best Practices", "Programming", "Development"]
+  },
+  {
+    "id": "4",
+    "name": "API Design with REST",
+    "description": "Learn the fundamentals of RESTful API design. Covering HTTP methods, status codes, resource modeling, and best practices for creating scalable and maintainable APIs.",
+    "contentImageLink": "https://images.unsplash.com/photo-1558494949-ef010cbdcc31?w=800&h=600&fit=crop&crop=center",
+    "contentLink": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+    "tags": ["API", "REST", "Backend", "Web Services", "HTTP"]
+  },
+  {
+    "id": "5",
+    "name": "Database Design Fundamentals",
+    "description": "Comprehensive overview of database design principles. Learn about normalization, entity-relationship modeling, indexing strategies, and performance optimization techniques.",
+    "contentImageLink": "https://images.unsplash.com/photo-1544383835-bda2bc66a55d?w=800&h=600&fit=crop&crop=center",
+    "contentLink": "https://www.w3.org/WAI/ER/tests/xhtml/testfiles/resources/pdf/dummy.pdf",
+    "tags": ["Database", "SQL", "Design", "Normalization", "Backend"]
+  }
+]
